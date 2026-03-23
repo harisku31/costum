@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NaxasShop</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="frame">
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <h1>NaxasShop</h1>
+
+        <div class="logo-area">
+
+            <img src="Desain tanpa judul (1).png" class="logo kiri">
+
+            <span class="x">X</span>
+
+            <img src="https://play-lh.googleusercontent.com/OU0BlP8C9-V7ECl2crma7B48nzDbK7liSLjn0j_fpTlyWG6qyEE-mw_KFZ9aOXF0a3w=w240-h480-rw" class="logo kanan">
+
+        </div>
+
+    </header>
+
+ <main class="content">
+
+<div class="info-box">
+
+<h1 class="produk-title">ALIGHT MOTION</h1>
+
+<h2>INFORMASI PEMBELIAN – NAXASSHOP</h2>
+
+<p><b>Halo!</b><br>
+Kami dari Tim <b>NaxasShop</b> mengucapkan terima kasih karena Anda telah melakukan pembelian akun <b>ALIGHT MOTION PRO</b> dengan masa aktif <b>1 bulan</b>.
+</p>
+
+<p>
+Agar akun dapat digunakan dengan baik, silakan ikuti peraturan dan ketentuan di bawah ini.
+</p>
+
+<h3>PERATURAN</h3>
+
+<ul>
+<li>Masukkan password yang telah diberikan oleh admin NaxasShop.</li>
+
+<li>Email/akun dan password sudah tersedia pada tombol <b>Salin (Copy)</b> yang disediakan.</li>
+
+<li>Dilarang membagikan akun kepada siapa pun tanpa izin.</li>
+
+<li>Halaman web ini memiliki masa berlaku. Jika masa berlaku habis, halaman akan menjadi <b>Error 404 / tidak valid</b>.</li>
+
+<li>Ketentuan larangan dapat dilihat di bagian bawah informasi akun dan password.</li>
+
+<li>Pembelian ini memiliki garansi selama <b>1 bulan</b> sesuai ketentuan yang berlaku.</li>
+<li>kelebihan akun ini menjadi <b>ALIGHT MOTION PRO</b></li>
+</ul>
+
+</div>
+
+<div class="akun-box">
+
+<h3>INFORMASI AKUN</h3>
+
+<!-- USER GMAIL -->
+<div class="akun-item">
+
+<label>User Gmail</label>
+
+<div class="akun-field">
+<input type="text" id="gmail" value="sisodiya@alatajaib.com" readonly style="filter:blur(6px);">
+
+<button onclick="copyGmail()">Salin Gmail</button>
+</div>
+
+</div>
+
+<!-- PASSWORD -->
+<div class="akun-item">
+
+<label>Password</label>
+
+<div class="akun-field">
+
+<input type="password" id="password" value="https://generator.email/sisodiya@alatajaib.com" readonly style="filter:blur(6px);">
+
+<button onclick="togglePassword()">Lihat</button>
+
+<button onclick="copyPassword()">Salin</button>
+
+</div>
+
+</div>
+
+</div>
+
+<div id="notif-copy" class="notif-copy">
+✔ Telah tersalin
+</div>
+
+
+<div class="passkey-area">
+
+<button class="unlock-btn" onclick="openPasskey()">
+Buka Informasi Akun
+</button>
+
+<button class="passkey-btn" onclick="openPasskey()">
+Passkey
+</button>
+
+<div class="larangan-box">
+
+<h3>LARANGAN</h3>
+
+<ul>
+
+<li>Dilarang mengubah password atau nama akun. Jika dilanggar, akun premium dapat hangus / dinonaktifkan.</li>
+
+<li>Link garansi hanya berlaku sesuai dengan tanggal yang tercantum pada tiket web garansi.</li>
+
+<li>Jika nama akun atau password diganti, maka garansi otomatis tidak berlaku.</li>
+
+<li>Dilarang membagikan (share) link garansi ini, karena sudah tercantum data nama dan akun Anda.</li>
+
+<li>Jika masa berlaku akun telah habis, maka akun akan tidak valid / Error 404.</li>
+
+</ul>
+
+</div>
+
+</div>
+
+
+<!-- POPUP PASSKEY -->
+<div id="passkey-modal" class="passkey-modal">
+
+<div class="passkey-box">
+
+<span class="close-passkey" onclick="closePasskey()">✕</span>
+
+<h3>Verifikasi Passkey</h3>
+
+
+<p class="passkey-text">
+Tulis password yang telah diberikan oleh admin NaxasShop
+</p>
+
+<input type="password" id="passkey-input" placeholder="Masukkan passkey">
+
+<button onclick="confirmPasskey()">Confirm</button>
+
+</div>
+
+</div>
+
+<div class="garansi-box">
+
+<h1 class="garansi-title">GARANSI</h1>
+
+<button class="garansi-btn" onclick="openGaransi()">
+Buka Halaman Garansi
+</button>
+
+<p class="garansi-text">
+
+Halo!<br>
+Terima kasih telah melakukan pembelian akun premium di <b>NaxasShop</b>.<br><br>
+
+Kami informasikan bahwa data garansi Anda telah diisi langsung oleh tim NaxasShop 
+sesuai dengan data pembelian yang terdaftar pada sistem kami.
+
+</p>
+
+</div>
+
+</main>
+
+    <footer class="footer">
+        © 2026 NaxasShop
+    </footer>
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
