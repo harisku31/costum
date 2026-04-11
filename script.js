@@ -82,7 +82,7 @@ pass.type = "password";
 // ===============================
 // PASSKEY SYSTEM
 // ===============================
-const PASSKEY = "NXS2121";
+const PASSKEY = "ASM2121";
 
 let attempts = 0;
 let locked = false;
